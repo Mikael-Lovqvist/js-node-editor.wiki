@@ -20,6 +20,10 @@ E:
   Collection of edges_
 H:
   Collection of hyperedges_
+data:
+  User data that could be used for metadata.
+type:
+  This type will both handle the drawing of the graph but also handle all editing. There will be some abstractions regarding mouse and keyboard events that are still work in progress.
 
 .. _vertices:
 .. _vertex:
