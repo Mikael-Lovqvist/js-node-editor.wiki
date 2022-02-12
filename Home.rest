@@ -6,26 +6,20 @@ Utility
 #######
 The graphs that are edited in this project must be able to support modelling both data flows in processing pipelines and connections in an electrical circuit. A processing pipeline is typically some sort of `directed graph`_ where an electric network is a hypergraph_.
 
+`Multiple edges`_ is not a goal of this project even though it might be possible to support it.
+Loops_ will be supported.
+
 Data structures
 ###############
 
 Graph
 -----
-V
+V:
   Collection of vertices_
-E
+E:
   Collection of edges_
-H
+H:
   Collection of hyperedges_
-
-Notes:
-  `Multiple edges`_ is not a goal of this structure even though it might be possible to support it.
-  Loops_ will be supported.
-
-.. _`directed graph`: https://en.wikipedia.org/wiki/Directed_graph#Types_of_directed_graphs
-.. _hypergraph: https://en.wikipedia.org/wiki/Hypergraph
-.. _`Multiple edges`: https://en.wikipedia.org/wiki/Multiple_edges
-.. _Loops: https://en.wikipedia.org/wiki/Loop_(graph_theory)
 
 .. _vertices:
 .. _vertex:
@@ -60,3 +54,8 @@ data:
   User data for the hyperedge, this could include metadata about when the hyperedge was created but also control points for how to graphically represent the hyperedge.
 type:
   Reference to an hyperedge type instance that will be responsible for drawing the hyperedge on the canvas.
+
+.. _`directed graph`: https://en.wikipedia.org/wiki/Directed_graph#Types_of_directed_graphs
+.. _hypergraph: https://en.wikipedia.org/wiki/Hypergraph
+.. _`Multiple edges`: https://en.wikipedia.org/wiki/Multiple_edges
+.. _Loops: https://en.wikipedia.org/wiki/Loop_(graph_theory)
