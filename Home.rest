@@ -1,0 +1,25 @@
+=============
+Project notes
+=============
+
+Utility
+-------
+The graphs that are edited in this project must be able to support modelling both data flows in processing pipelines and connections in an electrical circuit. A processing pipeline is typically some sort of `directed graph`_ where an electric network is a hypergraph_.
+In order to facilitate this we will define a graph as:
+
+V
+  Vertices - A collection of vertices
+E
+  Edges - A collection of edges that have two references to vertices (A, B) and a type (T).
+  T will provide a property for whether the edge is directional or not. If it is directional it can be either A to B or B to A.
+  T will also decide whether loops_ are allowed or not (A and B are the same).
+H
+  Hyperedges - A collection of hyperedges that can refer to at least one vertex.
+
+Note that these graphs vill not support `multiple edges`_
+
+
+.. _`directed graph`: https://en.wikipedia.org/wiki/Directed_graph#Types_of_directed_graphs
+.. _hypergraph: https://en.wikipedia.org/wiki/Hypergraph
+.. _`multiple edges`: https://en.wikipedia.org/wiki/Multiple_edges
+.. _loops: https://en.wikipedia.org/wiki/Loop_(graph_theory)
