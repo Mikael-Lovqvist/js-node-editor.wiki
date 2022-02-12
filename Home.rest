@@ -3,11 +3,14 @@ Project notes
 =============
 
 Utility
--------
+#######
 The graphs that are edited in this project must be able to support modelling both data flows in processing pipelines and connections in an electrical circuit. A processing pipeline is typically some sort of `directed graph`_ where an electric network is a hypergraph_.
 
-Graph structure
----------------
+Data structures
+###############
+
+Graph
+-----
 V
   Collection of vertices_
 E
@@ -25,13 +28,35 @@ Notes:
 .. _Loops: https://en.wikipedia.org/wiki/Loop_(graph_theory)
 
 .. _vertices:
-Vertex structure
-----------------
+.. _vertex:
+Vertex
+------
+data:
+  User data for the vertex, this could include ID or metadata about when it was created and such.
+type:
+  Reference to a vertex type instance that will be responsible for drawing the node in the canvas.
 
 .. _edges:
-Edge structure
---------------
+.. _edge:
+Edge
+----
+A:
+  First endpoint of edge, a reference to a vertex_.
+B:
+  Second endpoint of edge, a reference to a vertex_.
+data:
+  User data for the edge, this could include metadata about when the edge was created but also control points for graphically adjusting the edge.
+type:
+  Reference to an edge type instance that will be responsible for drawing the edge on the canvas.
+
 
 .. _hyperedges:
-Hyperedge structure
--------------------
+.. _hyperedge:
+Hyperedge
+---------
+vertices:
+  Collection of reference to vertex_. Shall be at least one.
+data:
+  User data for the hyperedge, this could include metadata about when the hyperedge was created but also control points for how to graphically represent the hyperedge.
+type:
+  Reference to an hyperedge type instance that will be responsible for drawing the hyperedge on the canvas.
