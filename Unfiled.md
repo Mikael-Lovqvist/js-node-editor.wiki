@@ -25,7 +25,7 @@ The main idea is to define a versatile calling convention that is easy and not t
 The main drawback is that as far as I know you can't define variable amount of arguments like in python. In python you can do:
 
 ```python3
-def some_function(pos1, remaining_pos*, named_arg, **remaining_named_args):
+def some_function(pos1, *remaining_pos, named_arg, **remaining_named_args):
    pass
 ```
 
