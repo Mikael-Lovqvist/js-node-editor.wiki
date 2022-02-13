@@ -12,7 +12,7 @@ Assumption here is that `Volvo` and `Saab` are both extensions of `Vehicle` and 
 some_function(new Volvo(), new Saab(), {item: 123}, new Flowerpot());
 ```
 
-The first thing some_function would do (assuming it supports `Vehicle`s and `HouseholdItem`s:
+The first thing `some_function` would do (assuming it supports `Vehicle`s and `HouseholdItem`s:
 
 ```es6
 const args = arguments_to_bins_and_settings(arguments, Vehicle, HouseholdItem);
